@@ -6,6 +6,8 @@
 
 html { scroll-padding-top: 100px; }
 body { overflow-x: clip; }
+/* Keep the two home sliders from making the page slide sideways on tablets */
+#services-index, #reviews { overflow-x: clip; }
 /* The template tints every span and i blue; keep buttons and dark areas white */
 .navbar span, .navbar i, footer .mb-brand span { color: #fff; }
 
@@ -21,11 +23,10 @@ section p, section dt, .accordion-body, .review blockquote { color: #414b50; }
 .features i, .form-control:focus { border-color: #027368; }
 a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 3px solid #F26A4B; outline-offset: 3px; }
 
-/* Logo and name in the menu and footer */
-.mb-brand { display: inline-flex; align-items: center; gap: 12px; font-family: 'Baloo Thambi', sans-serif; text-decoration: none; text-align: left; }
+/* Name in the menu and footer */
+.mb-brand { display: inline-flex; align-items: center; font-family: 'Baloo Thambi', sans-serif; text-decoration: none; text-align: left; }
 .mb-brand span { font-size: 28px; line-height: 1; }
 .mb-brand small { display: block; font-size: 15px; letter-spacing: 1px; }
-.mb-brand img { flex: none; height: 54px; width: auto; }
 nav.navbar .mb-brand, nav.navbar.shrink .mb-brand { padding: 8px 0 !important; }
 .navbar-toggler:hover, .navbar-toggler:focus { background-color: #03658C; }
 
@@ -105,11 +106,12 @@ section.pages.mb-banner { padding: 0; }
 
 /* Footer */
 .mb-footer-links { display: flex; flex-wrap: wrap; gap: 6px 22px; justify-content: center; list-style: none; margin: 0; padding: 0; }
+.mb-footer-links a { display: inline-block; padding: 4px; }
 
 @media (max-width: 1199px) {
 	.mb-banner .jumbotron { margin-top: 60px; }
-	nav.navbar .mb-brand span { font-size: 24px; }
-	nav.navbar .mb-brand img { height: 42px; }
+	nav.navbar .mb-brand span { font-size: 26px; }
+	nav.navbar .mb-brand small { font-size: 12px; }
 	.navbar .container { flex-wrap: wrap; }
 }
 @media (max-width: 991px) {
