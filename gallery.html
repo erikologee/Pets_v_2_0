@@ -1,333 +1,121 @@
 <!DOCTYPE html>
-<html lang="">
-   <head>
-      <meta charset="utf-8">
-      <!--[if IE]>
-      <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <![endif]-->
-      <meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport">
-      <meta content="" name="description">
-      <meta content="" name="author">
-      <!-- Page title -->
-      <title>Petz - Pet HTML5 Template</title>
-      <!--[if lt IE 9]>
-      <script src="js/respond.js"></script>
-      <![endif]-->
-      <!-- Bootstrap Core CSS -->
-      <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css">
-      <!-- Icon fonts -->
-      <link href="fonts/fontawesome/fontawesome-all.min.css" rel="stylesheet" type="text/css">
-      <link href="fonts/flaticons/flaticon.css" rel="stylesheet" type="text/css">
-      <!-- Google fonts -->
-      <link href="https://fonts.googleapis.com/css?family=Lato:400,800%7CBaloo+Thambi" rel="stylesheet">
-      <!-- Style CSS -->
-      <link href="css/style.css" rel="stylesheet">
-      <!-- Plugins CSS -->
-      <link href="css/plugins.css" rel="stylesheet">
-      <!-- Color Style CSS -->
-      <link href="styles/maincolors.css" rel="stylesheet">
-      <!-- Favicons-->
-      <link href="/apple-icon-72x72.png" rel="apple-touch-icon" sizes="72x72">
-      <link href="/apple-icon-114x114.png" rel="apple-touch-icon" sizes="114x114">
-      <link href="favicon.ico" rel="shortcut icon" type="image/x-icon">
-   </head>
-   <body id="page-top">
-      <!-- Preloader -->
-      <div id="preloader">
-         <div class="spinner">
-            <div class="bounce1"></div>
-         </div>
-      </div>
-      <!-- Preloader ends -->
-      <a aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation" class="close-navbar-toggler collapsed" data-bs-target="#navbar" data-bs-toggle="collapse" href="">
-      </a>
-      <nav class="navbar navbar-expand-xl navbar-custom fixed-top p-0">
-         <div class="container">
-            <div class="navbar-brand navbar-brand-centered page-scroll">
-               <a href="index.html">
-                  <!-- logo  -->
-                  <img alt="" class="img-fluid" src="img/CustomImage/logo-20260730-163606.png">
-               </a>
-            </div>
-            <!-- Hamburger menu -->
-            <button aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbar" data-bs-toggle="collapse" type="button">
-            <i class="fas fa-bars"></i>
-            </button>
-            <!-- /Hamburger menu -->
-            <div class="collapse navbar-collapse" id="navbar">
-               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                  <li class="nav-item dropdown">
-                     <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown" role="button">
-                     Home
-                     </a>
-                     <ul class="dropdown-menu">
-                        <li class="dropdown-item"><a href="index.html">Home with Slider 1</a></li>
-                        <li class="dropdown-item"><a href="index-layerslider1.html">Home with Slider 2</a></li>
-                        <li class="dropdown-item"><a href="index-layerslider2.html">Home with Slider 3</a></li>
-                        <li class="dropdown-item"><a href="index-parallax.html">Home with Parallax</a></li>
-                        <li class="dropdown-item"><a href="index-video.html">Home with Video</a></li>
-                     </ul>
-                  </li>
-                  <li class="nav-item">
-                     <a class="nav-link" href="about.html">About</a>
-                  </li>
-                  <li class="nav-item dropdown">
-                     <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown1" role="button">
-                     Pages
-                     </a>
-                     <ul class="dropdown-menu">
-                        <li class="dropdown-item"> <a href="adoption.html">Adoption</a></li>
-                        <li class="dropdown-item"><a href="adopt-single.html">Adoption Single</a></li>
-                        <li class="dropdown-item"><a href="services.html">Our Services</a></li>
-                        <li class="dropdown-item"><a href="services-single.html">Services Single</a></li>
-                        <li class="dropdown-item"><a href="team.html">Our Team</a></li>
-                        <li class="dropdown-item"><a href="pricing.html">Pricing</a></li>
-                        <li class="dropdown-item"><a href="testimonials.html">Testimonials</a></li>
-                        <li class="dropdown-item"><a href="elements.html">Elements</a></li>
-                     </ul>
-                  </li>
-               </ul>
-               <ul class="navbar-nav ms-auto">
-                  <li class="nav-item">
-                     <a class="nav-link" href="gallery.html">Gallery</a>
-                  </li>
-                  <li class="nav-item dropdown">
-                     <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown2" role="button">
-                     Blog
-                     </a>
-                     <ul class="dropdown-menu">
-                        <li class="dropdown-item"><a href="blog.html">Blog Home</a></li>
-                        <li class="dropdown-item"><a href="blog-single.html">Blog Post</a></li>
-                     </ul>
-                  </li>
-                  <li class="nav-item">
-                     <a class="nav-link" href="contact.html">Contact</a>
-                  </li>
-               </ul>
-            </div>
-         </div>
-      </nav>
-      <!-- /navbar ends -->
-      <!-- Section Gallery -->
-      <section class="pages" id="gallery">
-         <div class="jumbotron" data-bottom-top="background-position: 50% 80px;" data-center="background-position: 50% 0px;" data-top-bottom="background-position: 50% -80px;">
-            <!-- Heading -->
-            <div class="jumbo-heading" data-bottom-top="background-position: 50% 80px;" data-center="background-position: 50% 0px;" data-top-bottom="background-position: 50% -80px;">
-               <h1>Gallery</h1>
-            </div>
-         </div>
-         <div class="container">
-            <!-- centered Gallery navigation -->
-            <ul class="nav nav-pills category-isotope justify-content-center mt-5">
-               <li class="nav-item">
-                  <a class="nav-link active" data-bs-toggle="tab" data-filter="*" href="#">All</a>
-               </li>
-               <li class="nav-item">
-                  <a class="nav-link" data-bs-toggle="tab" data-filter=".dogcat" href="#">Dogs and cats</a>
-               </li>
-               <li class="nav-item">
-                  <a class="nav-link" data-bs-toggle="tab" data-filter=".other" href="#">Other pets</a>
-               </li>
-            </ul>
-            <!-- /ul -->
-            <!-- Gallery Starts-->
-            <div class="row">
-               <div class="col-lg-12 margin1">
-                  <div id="lightbox">
-                     <!-- Image 1 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery1.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery1.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 2 -->
-                     <div class="col-lg-4 col-md-6 other">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery2.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery2.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 3 -->
-                     <div class="col-lg-4 col-md-6 other">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery3.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery3.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 4 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery4.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery4.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 5 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery5.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery5.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 6 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery6.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery6.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 7 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery7.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery7.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 8 -->
-                     <div class="col-lg-4 col-md-6 other">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery8.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery8.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 9 -->
-                     <div class="col-lg-4 col-md-6 other">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery9.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery9.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 10 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery10.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery10.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 11 -->
-                     <div class="col-lg-4 col-md-6 other">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery11.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery11.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!-- Image 12 -->
-                     <div class="col-lg-4 col-md-6 dogcat">
-                        <div class="portfolio-item">
-                           <div class="gallery-thumb">
-                              <img alt="" class="img-fluid" src="img/gallery12.jpg">
-                              <span class="overlay-mask"></span>
-                              <a class="link centered" href="img/gallery12.jpg" title="You can add caption to pictures.">
-                              <i class="fa fa-expand"></i></a>
-                           </div>
-                        </div>
-                     </div>
-                     <!--image 12 ends -->
-                  </div>
-                  <!-- /lightbox-->
-               </div>
-               <!-- /col-lg-12-->
-            </div>
-            <!-- /row -->
-         </div>
-         <!-- /container -->
-      </section>
-      <!-- Section ends -->
-      <!-- Footer -->
-      <footer>
-         <!-- Contact info -->
-         <div class="container">
-            <div class="row">
-               <div class="col-lg-4 text-center">
-                  <!-- Footer logo -->
-                  <img alt="" class="mx-auto d-block img-fluid" src="img/CustomImage/logo-20260730-163606.png">
-               </div>
-               <!-- /.col-lg-4 -->
-               <div class="col-lg-4 text-center res-margin">
-                  <ul class="list-unstyled">
-                     <li><i class="fa fa-phone"></i>(000) 000-000</li>
-                     <li><i class="fa fa-envelope"></i>Email: <a href="mailto:your@email.com">site@email.com</a></li>
-                     <li><i class="fa fa-map-marker"></i>123 Anywhere Street, London, LO4 6ON</li>
-                  </ul>
-               </div>
-               <!-- /.col-lg-4 -->
-               <div class="col-lg-4 text-center res-margin">
-                   <span class ="footer-header">Follow us</span>
-                  <!--Social icons -->
-                  <div class="social-media">
-                     <a href="#" title=""><i class="fab fa-twitter"></i></a>
-                     <a href="#" title=""><i class="fab fa-facebook"></i></a>
-                     <a href="#" title=""><i class="fab fa-instagram"></i></a>
-                  </div>
-               </div>
-               <!-- /.col-lg-4 -->
-            </div>
-            <!-- /row -->
-         </div>
-         <!-- /.container -->
-         <!-- Credits-->
-         <div class="credits col-lg-12 text-center">
-            Copyright © 2017-2026 Designed by <a href="http://www.ingridkuhn.com">Ingrid K</a>
-            <!-- Go To Top Link -->
-            <div class="d-none d-lg-block">
-               <a class="back-to-top" href="#page-top"><i class="fa fa-angle-up"></i></a>
-            </div>
-         </div>
-         <!-- /credits -->
-      </footer>
-      <!-- /footer ends -->
-      <!-- Core JavaScript Files -->
-      <script src="vendor/jquery/jquery.min.js"></script>
-      <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
-      <!-- Main Js -->
-      <script src="js/main.js"></script>
-      <!--Other Plugins -->
-      <script src="js/plugins.js"></script>
-      <!-- Prefix free CSS -->
-      <script src="js/prefixfree.js"></script>
-   </body>
+<html lang="en-CA">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Gallery | Mama Beans Pet Care</title>
+	<meta name="description" content="Photos of the dogs and cats who have stayed with Mama Beans in Saint John, NB.">
+	<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+	<!-- Icon fonts -->
+	<link href="fonts/fontawesome/fontawesome-all.min.css" rel="stylesheet">
+	<link href="fonts/flaticons/flaticon.css" rel="stylesheet">
+	<!-- Google fonts -->
+	<link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CBaloo+Thambi&display=swap" rel="stylesheet">
+	<!-- Template styles, colours, then Mama Beans changes -->
+	<link href="css/style.css" rel="stylesheet">
+	<link href="css/plugins.css" rel="stylesheet">
+	<link href="styles/maincolors.css" rel="stylesheet">
+	<link href="css/mamabeans.css" rel="stylesheet">
+	<link href="apple-icon-72x72.png" rel="apple-touch-icon" sizes="72x72">
+	<link href="apple-icon-114x114.png" rel="apple-touch-icon" sizes="114x114">
+	<link href="favicon.ico" rel="icon" sizes="32x32">
+	<link href="img/mamabeans/icon.svg" rel="icon" type="image/svg+xml">
+</head>
+<body id="page-top" class="page-gallery">
+	<!-- Navigation -->
+	<nav class="navbar navbar-expand-xl navbar-custom fixed-top p-0">
+		<div class="container">
+			<a class="mb-brand" href="index.html"><img alt="" height="54" src="img/mamabeans/logo-ears-white.svg" width="57"><span>Mama Beans<small>Pet Care</small></span></a>
+			<button aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbar" data-bs-toggle="collapse" type="button"><i class="fas fa-bars"></i></button>
+			<div class="collapse navbar-collapse" id="navbar">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+					<li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+					<li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a></li>
+					<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<section class="pages mb-banner">
+		<div class="jumbotron" style="background-image:url('img/mamabeans/banner-gallery.jpg')">
+			<div class="jumbo-heading">
+				<h1>Gallery</h1>
+			</div>
+		</div>
+	</section>
+
+	<section id="gallery">
+		<div class="container">
+			<p class="text-center mb-5">Some of the friends who have shared walks, naps and snacks with us.</p>
+			<div class="mb-gallery image-lightbox">
+				<a href="img/mamabeans/gallery-22.jpg" title="Two dogs on a boardwalk"><img alt="Two dogs on a boardwalk" loading="lazy" src="img/mamabeans/gallery-22-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-21.jpg" title="Smiling Australian shepherd with a toy"><img alt="Smiling Australian shepherd with a toy" loading="lazy" src="img/mamabeans/gallery-21-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-18.jpg" title="Small dog and tabby cat nose to nose"><img alt="Small dog and tabby cat nose to nose" loading="lazy" src="img/mamabeans/gallery-18-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-23.jpg" title="Fluffy golden dog in an orange bandana"><img alt="Fluffy golden dog in an orange bandana" loading="lazy" src="img/mamabeans/gallery-23-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-12.jpg" title="Golden retriever and Bernese mountain dog with a stick"><img alt="Golden retriever and Bernese mountain dog with a stick" loading="lazy" src="img/mamabeans/gallery-12-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-07.jpg" title="Black dog with a snowy face"><img alt="Black dog with a snowy face" loading="lazy" src="img/mamabeans/gallery-07-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-17.jpg" title="Small brown dog and curly black dog on a deck"><img alt="Small brown dog and curly black dog on a deck" loading="lazy" src="img/mamabeans/gallery-17-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-02.jpg" title="Small brown dog in a bow tie"><img alt="Small brown dog in a bow tie" loading="lazy" src="img/mamabeans/gallery-02-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-14.jpg" title="Tabby cat looking up"><img alt="Tabby cat looking up" loading="lazy" src="img/mamabeans/gallery-14-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-04.jpg" title="Scruffy tan and black dog on the grass"><img alt="Scruffy tan and black dog on the grass" loading="lazy" src="img/mamabeans/gallery-04-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-08.jpg" title="Three dogs waiting in the kitchen"><img alt="Three dogs waiting in the kitchen" loading="lazy" src="img/mamabeans/gallery-08-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-26.jpg" title="Yellow Lab puppy asleep"><img alt="Yellow Lab puppy asleep" loading="lazy" src="img/mamabeans/gallery-26-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-15.jpg" title="Small dog and shepherd by the wood stove"><img alt="Small dog and shepherd by the wood stove" loading="lazy" src="img/mamabeans/gallery-15-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-25.jpg" title="Golden dog wading in the water"><img alt="Golden dog wading in the water" loading="lazy" src="img/mamabeans/gallery-25-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-16.jpg" title="Black dog in an orange harness"><img alt="Black dog in an orange harness" loading="lazy" src="img/mamabeans/gallery-16-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-01.jpg" title="Brown dog with crossed paws"><img alt="Brown dog with crossed paws" loading="lazy" src="img/mamabeans/gallery-01-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-03.jpg" title="Three dogs playing in a green yard"><img alt="Three dogs playing in a green yard" loading="lazy" src="img/mamabeans/gallery-03-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-11.jpg" title="Brindle dog with a blue ball"><img alt="Brindle dog with a blue ball" loading="lazy" src="img/mamabeans/gallery-11-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-20.jpg" title="Two small dogs on the kitchen floor"><img alt="Two small dogs on the kitchen floor" loading="lazy" src="img/mamabeans/gallery-20-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-10.jpg" title="Two dogs meeting on a walk"><img alt="Two dogs meeting on a walk" loading="lazy" src="img/mamabeans/gallery-10-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-06.jpg" title="Shepherd mix on a forest walk"><img alt="Shepherd mix on a forest walk" loading="lazy" src="img/mamabeans/gallery-06-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-05.jpg" title="Small brown dog sitting politely"><img alt="Small brown dog sitting politely" loading="lazy" src="img/mamabeans/gallery-05-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-19.jpg" title="Curly golden doodle on a wood floor"><img alt="Curly golden doodle on a wood floor" loading="lazy" src="img/mamabeans/gallery-19-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-09.jpg" title="Brindle dog resting on the couch"><img alt="Brindle dog resting on the couch" loading="lazy" src="img/mamabeans/gallery-09-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-13.jpg" title="Two small dogs cuddled on the couch"><img alt="Two small dogs cuddled on the couch" loading="lazy" src="img/mamabeans/gallery-13-thumb.jpg"></a>
+				<a href="img/mamabeans/gallery-24.jpg" title="Golden dog resting on the beach"><img alt="Golden dog resting on the beach" loading="lazy" src="img/mamabeans/gallery-24-thumb.jpg"></a>
+			</div>
+			<p class="text-center mt-5"><a class="btn" href="contact.html">Book a Meet &amp; Greet</a></p>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<footer>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-4 text-center">
+					<a class="mb-brand" href="index.html"><img alt="" height="54" src="img/mamabeans/logo-ears-white.svg" width="57"><span>Mama Beans<small>Pet Care</small></span></a>
+				</div>
+				<div class="col-lg-4 text-center res-margin">
+					<!-- Add your phone number and email here when you are ready -->
+					<p class="mb-0">Saint John, New Brunswick</p>
+					<p class="mb-0"><a href="contact.html">Send us a message</a></p>
+				</div>
+				<div class="col-lg-4 text-center res-margin">
+					<ul class="mb-footer-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="services.html">Services</a></li>
+						<li><a href="pricing.html">Pricing</a></li>
+						<li><a href="gallery.html">Gallery</a></li>
+						<li><a href="contact.html">Contact</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="credits col-lg-12 text-center">
+			Copyright © 2026 Mama Beans Pet Care. Template by <a href="http://www.ingridkuhn.com">Ingrid K</a>
+			<div class="d-none d-lg-block">
+				<a aria-label="Back to top" class="back-to-top" href="#page-top"><i class="fa fa-angle-up"></i></a>
+			</div>
+		</div>
+	</footer>
+
+	<script src="vendor/jquery/jquery.min.js"></script>
+	<script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/plugins.js"></script>
+</body>
 </html>

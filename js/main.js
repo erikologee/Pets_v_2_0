@@ -193,20 +193,20 @@ $(window).on("load", function() {
     });
     
 
-	//initialize skrollr
-	
-    skrollr.init({
-        smoothScrolling: true,
-		forceHeight: false			
-    });
+	//initialize skrollr, only on pages that use its scroll effects
 
-    // disable skrollr if using handheld device
-	
-    if( /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ) {
-        skrollr.init().destroy();
+    if ($('[data-center], [data-bottom-top], [data-top-bottom], [data-start]').length) {
+        skrollr.init({
+            smoothScrolling: true,
+            forceHeight: false
+        });
+
+        // disable skrollr if using handheld device
+        if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+            skrollr.init().destroy();
+        }
     }
-	
-  	
+
     //Isotope Nav Filter
 
     $('.category-isotope a').on('click', function() {
